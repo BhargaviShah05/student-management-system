@@ -1,0 +1,24 @@
+/* Navbar color */
+.navbar {
+    background-color: #4a148c !important;
+}
+
+/* Card hover effect */
+.card {
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Fade-in animation */
+main {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
